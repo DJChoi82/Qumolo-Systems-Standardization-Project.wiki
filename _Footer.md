@@ -1,11 +1,11 @@
 Standard Operating Procedure
 1.	Purpose
-How technology will be handled for onboarding employees
+How technology will be handled for employees that are terminated
 
 2.	Scope
-Make sure new employees' technology needs are met. 
+Ensure the safety of data by properly handling an employee’s termination who has access to systems. 
 
 3.	Procedure
-Provide new Sale Teams employees with a virtual desktop that is fully equipped with Microsoft Outlook, OneNote, and synced with 365 if they are the sales team. 
+To ensure that data is secure we would disable the user’s access to the network and delete their user account.
 
-If they are a software engineer, they will receive a VM with Linux Desktop. Already installed with VS Code and Mozilla Thunderbird synced with 365. 
+Courtney Johnson
