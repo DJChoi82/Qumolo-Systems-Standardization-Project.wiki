@@ -26,3 +26,5 @@ Grab the work stations’ ip addresses.
 A how to RDP for workers using GUI not technical (Windows):
 
 For first time use, employees will have to open up the Remote Desktop Connection application. Select Show Options and input provided ip address along with their username for their machine. Employees will need to use a VPN to connect to their work computer since it’s not on the same network. Information on how to set up a VPN will be sent through an email.
+
+-Lars Clausen
