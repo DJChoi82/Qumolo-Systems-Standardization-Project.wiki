@@ -12,4 +12,10 @@ Deadlines
 Context of problem
 Threat to security of data
 
-Severity Level
+Severity Level:
+
+Critical- Issues that don't allow work to be achieved. Outages, Network problems, or malware attacks. Immediate.
+
+Important- Important issues, but they do not affect ability of clients to be productive. Within 3 hours.
+
+Information- Questions relating to technical components or requests for general information. Within 1 day.
